@@ -3,7 +3,7 @@
 * **Download:**
 
 
-First of all you have to download the Library from Releases.
+First of all you have to download the Library from Releases or here: https://github.com/fedepvg/High-Score-Library/releases/download/v1.0/HighScore-Lib-v1.0.zip
 
 Once you've done that, you need to extract the content of the file in your project directory. This will have two folders: include and lib.
 
